@@ -1,0 +1,4 @@
+timestamp,sender_account,receiver_account,upi_id,phone,amount
+2026-09-18 10:31,V001,A001,victim@upi,9876543210,50000
+2026-09-18 10:34,A001,A002,mule@upi,9876500000,48000
+2026-09-18 10:37,A002,A003,cashout@upi,9876500000,45000

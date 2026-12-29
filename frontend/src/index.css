@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-950 text-slate-100 min-h-screen overflow-x-hidden font-sans;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(14, 165, 233, 0.04) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(99, 102, 241, 0.04) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(239, 68, 68, 0.03) 0px, transparent 50%);
+  }
+
+  /* Custom dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b111e;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+@layer utilities {
+  .cyber-glow-blue {
+    box-shadow: 0 0 20px -5px rgba(56, 189, 248, 0.25);
+  }
+  .cyber-glow-red {
+    box-shadow: 0 0 20px -5px rgba(239, 68, 68, 0.25);
+  }
+  .cyber-glow-amber {
+    box-shadow: 0 0 20px -5px rgba(245, 158, 11, 0.25);
+  }
+  .cyber-card {
+    @apply bg-dark-900/90 border border-slate-800/80 rounded-xl backdrop-blur-md transition-all duration-200;
+  }
+  .cyber-card:hover {
+    @apply border-slate-700/80;
+  }
+}
